@@ -1,0 +1,6 @@
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/I2C_Practice_4/CMakeFiles/I2C_Practice_4.dir
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/I2C_Practice_4/CMakeFiles/edit_cache.dir
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/I2C_Practice_4/CMakeFiles/rebuild_cache.dir
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/I2C_Practice_4/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/I2C_Practice_4/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+C:/Users/emman/STM32CubeIDE/workspace_1.18.2/I2C_Practice_4/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
